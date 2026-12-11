@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samsung | Innovation for All</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#" class="logo">SAMSUNG</a>
+
+  <nav id="nav">
+    <a href="#home">Bosh sahifa</a>
+    <a href="#products">Mahsulotlar</a>
+    <a href="#about">Biz haqimizda</a>
+    <a href="#contact">Aloqa</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="themeBtn" aria-label="Rejimni almashtirish">☾</button>
+    <button id="cartBtn" aria-label="Savatcha">🛒 <span id="cartCount">0</span></button>
+    <button id="menuBtn" aria-label="Menyu">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <span>GALAXY AI</span>
+    <h1>Kelajakni kashf eting.</h1>
+    <p>Samsung bilan yangi texnologiyalar olamiga qadam qo‘ying.</p>
+    <a href="#products" class="btn">Mahsulotlarni ko‘rish</a>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=1200&q=85"
+         alt="Zamonaviy smartfon">
+  </div>
+</section>
+
+<section class="categories">
+  <h2>Mahsulot kategoriyalari</h2>
+  <div class="category-list">
+    <button class="category active" data-category="all">Barchasi</button>
+    <button class="category" data-category="phone">Telefonlar</button>
+    <button class="category" data-category="tablet">Planshetlar</button>
+    <button class="category" data-category="tv">Televizorlar</button>
+    <button class="category" data-category="audio">Audio</button>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-title">
+    <h2>Samsung mahsulotlari</h2>
+    <p>O‘zingizga mos texnologiyani tanlang</p>
+  </div>
+
+  <div class="search">
+    <input type="search" id="searchInput"
+      placeholder="Mahsulot nomini qidiring...">
+  </div>
+
+  <div class="product-grid" id="productGrid">
+
+    <article class="product-card" data-category="phone" data-name="Galaxy S25 Ultra">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=800&q=85" alt="Galaxy S25 Ultra">
+      </div>
+      <div class="product-info">
+        <span class="tag">PREMIUM</span>
+        <h3>Galaxy S25 Ultra</h3>
+        <p>Kuchli kamera va zamonaviy imkoniyatlar.</p>
+        <strong>$1,099</strong>
+        <button class="add-cart" data-name="Galaxy S25 Ultra" data-price="1099">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy S25 Ultra">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="phone" data-name="Galaxy Z Fold">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=800&q=85" alt="Galaxy Z Fold">
+      </div>
+      <div class="product-info">
+        <span class="tag">FOLDABLE</span>
+        <h3>Galaxy Z Fold</h3>
+        <p>Yig‘iladigan innovatsion smartfon.</p>
+        <strong>$1,799</strong>
+        <button class="add-cart" data-name="Galaxy Z Fold" data-price="1799">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy Z Fold">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="phone" data-name="Galaxy Z Flip">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=800&q=85" alt="Galaxy Z Flip">
+      </div>
+      <div class="product-info">
+        <span class="tag">FASHION</span>
+        <h3>Galaxy Z Flip</h3>
+        <p>Ixcham va zamonaviy dizayn.</p>
+        <strong>$999</strong>
+        <button class="add-cart" data-name="Galaxy Z Flip" data-price="999">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy Z Flip">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="phone" data-name="Galaxy A56">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?auto=format&fit=crop&w=800&q=85" alt="Galaxy A56">
+      </div>
+      <div class="product-info">
+        <span class="tag">POPULAR</span>
+        <h3>Galaxy A56</h3>
+        <p>Kundalik foydalanish uchun qulay telefon.</p>
+        <strong>$499</strong>
+        <button class="add-cart" data-name="Galaxy A56" data-price="499">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy A56">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="tablet" data-name="Galaxy Tab S10">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=800&q=85" alt="Galaxy Tab">
+      </div>
+      <div class="product-info">
+        <span class="tag">TABLET</span>
+        <h3>Galaxy Tab S10</h3>
+        <p>O‘qish, ishlash va ijod qilish uchun.</p>
+        <strong>$799</strong>
+        <button class="add-cart" data-name="Galaxy Tab S10" data-price="799">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy Tab S10">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="tv" data-name="Samsung Smart TV">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=85" alt="Samsung Smart TV">
+      </div>
+      <div class="product-info">
+        <span class="tag">SMART TV</span>
+        <h3>Samsung Smart TV</h3>
+        <p>Yuqori sifatli tasvir va katta ekran.</p>
+        <strong>$899</strong>
+        <button class="add-cart" data-name="Samsung Smart TV" data-price="899">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Samsung Smart TV">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="audio" data-name="Galaxy Buds">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=800&q=85" alt="Galaxy Buds">
+      </div>
+      <div class="product-info">
+        <span class="tag">AUDIO</span>
+        <h3>Galaxy Buds</h3>
+        <p>Sifatli va qulay simsiz quloqchin.</p>
+        <strong>$149</strong>
+        <button class="add-cart" data-name="Galaxy Buds" data-price="149">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy Buds">Batafsil</button>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="audio" data-name="Galaxy Watch">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=85" alt="Galaxy Watch">
+      </div>
+      <div class="product-info">
+        <span class="tag">WEARABLE</span>
+        <h3>Galaxy Watch</h3>
+        <p>Har kungi faoliyatingiz uchun aqlli soat.</p>
+        <strong>$299</strong>
+        <button class="add-cart" data-name="Galaxy Watch" data-price="299">Savatchaga qo‘shish</button>
+        <button class="details" data-name="Galaxy Watch">Batafsil</button>
+      </div>
+    </article>
+
+  </div>
+
+  <p id="noResults" hidden>Mahsulot topilmadi.</p>
+</section>
+
+<section class="about" id="about">
+  <div>
+    <span>INNOVATION FOR ALL</span>
+    <h2>Texnologiya bilan chegaralarni kengaytiring.</h2>
+    <p>Samsung — zamonaviy qurilmalar va innovatsion yechimlar olami.</p>
+    <a href="https://www.samsung.com/" target="_blank" rel="noopener" class="btn">Samsung rasmiy sayti</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Biz bilan bog‘laning</h2>
+  <form id="contactForm">
+    <input type="text" id="contactName" placeholder="Ismingiz" required>
+    <input type="email" id="contactEmail" placeholder="Email" required>
+    <textarea id="contactMessage" placeholder="Xabaringiz" required></textarea>
+    <button class="btn" type="submit">Yuborish</button>
+  </form>
+  <p id="contactResult"></p>
+</section>
+
+<footer>
+  <a href="#" class="logo">SAMSUNG</a>
+  <p>Innovation for All © 2026</p>
+  <p>Mustaqil Samsung uslubidagi demo loyiha.</p>
+</footer>
+
+<div class="modal" id="productModal">
+  <div class="modal-box">
+    <button id="closeModal" class="close">✕</button>
+    <h2 id="modalName"></h2>
+    <p id="modalText"></p>
+    <a href="https://www.samsung.com/" target="_blank" rel="noopener" class="btn">Rasmiy sayt</a>
+  </div>
+</div>
+
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>Savatcha</h2>
+    <button id="closeCart">✕</button>
+  </div>
+  <div id="cartItems"></div>
+  <h3>Jami: $<span id="totalPrice">0</span></h3>
+  <button id="clearCart" class="btn">Savatchani tozalash</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
